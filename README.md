@@ -134,18 +134,17 @@ Explore the complete **[LLMPreSS index collection on Hugging Face](https://huggi
 
 | Corpus | Related LLM | Indexed passages | 📦 Compact | 🎯 Quality |
 | :--- | :--- | ---: | ---: | ---: |
-| **RedPajama** | [RedPajama-INCITE-7B-Instruct](https://huggingface.co/togethercomputer/RedPajama-INCITE-7B-Instruct) | ~1.53 billion | [**~61.5 GB**](https://huggingface.co/datasets/JamshidJDMY/LLMPreSS_RedPajama_compact) | [**~110.5 GB**](https://huggingface.co/datasets/JamshidJDMY/LLMPreSS_RedPajama_quality) |
-| **NanoChat** | [Gaggle NanoChat IFT](https://huggingface.co/castorini/gaggle-nanochat-ift-climbmix-20261031) | ~615 million | [**~24.9 GB**](https://huggingface.co/datasets/JamshidJDMY/LLMPreSS_NanoChat_compact) | [**~44.5 GB**](https://huggingface.co/datasets/JamshidJDMY/LLMPreSS_NanoChat_quality) |
 | **Amber** | [AmberChat](https://huggingface.co/IFM/AmberChat) | ~1.21 billion | [**~48.5 GB**](https://huggingface.co/datasets/JamshidJDMY/LLMPreSS_Amber_compact) | [**~87.1 GB**](https://huggingface.co/datasets/JamshidJDMY/LLMPreSS_Amber_quality) |
+| **RedPajama** | [RedPajama-INCITE-7B-Instruct](https://huggingface.co/togethercomputer/RedPajama-INCITE-7B-Instruct) | ~1.53 billion | [**~61.5 GB**](https://huggingface.co/datasets/JamshidJDMY/LLMPreSS_RedPajama_compact) | [**~110.5 GB**](https://huggingface.co/datasets/JamshidJDMY/LLMPreSS_RedPajama_quality) |
 | **OLMo** | [Olmo-3-7B-Instruct](https://huggingface.co/allenai/Olmo-3-7B-Instruct) | ~6.87 billion | [**~275.0 GB**](https://huggingface.co/datasets/JamshidJDMY/LLMPreSS_OLMo_compact) | [**~494.8 GB**](https://huggingface.co/datasets/JamshidJDMY/LLMPreSS_OLMo_quality) |
+| **NanoChat** | [Gaggle NanoChat IFT](https://huggingface.co/castorini/gaggle-nanochat-ift-climbmix-20261031) | ~615 million | [**~24.9 GB**](https://huggingface.co/datasets/JamshidJDMY/LLMPreSS_NanoChat_compact) | [**~44.5 GB**](https://huggingface.co/datasets/JamshidJDMY/LLMPreSS_NanoChat_quality) |
 
 *Sizes are approximate downloads (decimal GB) for `index.faiss` + `lists.ivfdata`, excluding the separately cached encoder and any filesystem/download overhead. Click a size to view its Hugging Face repository.*
 
-**Training data coverage:** The RedPajama index includes both the pretraining
-and instruction-tuning data used by
-[RedPajama-INCITE-7B-Instruct](https://huggingface.co/togethercomputer/RedPajama-INCITE-7B-Instruct).
-The Amber index likewise includes both the pretraining and instruction-tuning
-data used by [AmberChat](https://huggingface.co/IFM/AmberChat). The OLMo index
+**Training data coverage:** The Amber index includes both the pretraining and
+instruction-tuning data used by [AmberChat](https://huggingface.co/IFM/AmberChat).
+The RedPajama index includes both the pretraining and instruction-tuning data
+used by [RedPajama-INCITE-7B-Instruct](https://huggingface.co/togethercomputer/RedPajama-INCITE-7B-Instruct). The OLMo index
 includes pretraining and instruction-tuning data for
 [Olmo-3-7B-Instruct](https://huggingface.co/allenai/Olmo-3-7B-Instruct), excluding
 DPO and RL data. The NanoChat index covers the documented ClimbMix training
