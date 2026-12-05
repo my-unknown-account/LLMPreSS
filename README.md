@@ -71,7 +71,7 @@ python -m pip install .
 from llmpress import SemanticIndex
 
 # Automatically loads or downloads the selected index.
-index = SemanticIndex("ClimbMix", edition="compact", verbose=True)
+index = SemanticIndex("NanoChat", edition="compact", verbose=True)
 
 results = index.search("Hamiltonian paths in cubic graphs", top_k=5)
 
@@ -99,7 +99,7 @@ python notebooks/example_search.py
 
 The notebook automatically **installs LLMPreSS**, downloads the **selected corpus index and matching BGE encoder** to the Colab environment, and lets you **enter semantic queries and explore ranked passages and source metadata**. You can also export results to JSON.
 
-The example starts with **ClimbMix**. Choose a Colab runtime with enough available disk space and memory for your selected index; free runtime resource limits may vary.
+The example starts with **NanoChat**. Choose a Colab runtime with enough available disk space and memory for your selected index; free runtime resource limits may vary.
 
 <a id="how-it-works"></a>
 
@@ -135,7 +135,7 @@ Explore the complete **[LLMPreSS index collection on Hugging Face](https://huggi
 | Corpus | Related LLM | Indexed passages | 📦 Compact | 🎯 Quality |
 | :--- | :--- | ---: | ---: | ---: |
 | **RedPajama** | [RedPajama-INCITE-7B-Instruct](https://huggingface.co/togethercomputer/RedPajama-INCITE-7B-Instruct) | ~1.53 billion | [**~61.5 GB**](https://huggingface.co/datasets/JamshidJDMY/LLMPreSS_RedPajama_compact) | [**~110.5 GB**](https://huggingface.co/datasets/JamshidJDMY/LLMPreSS_RedPajama_quality) |
-| **ClimbMix** | Exact corpus match not verified | ~614 million | [**~24.8 GB**](https://huggingface.co/datasets/JamshidJDMY/LLMPreSS_ClimbMix_compact) | [**~44.5 GB**](https://huggingface.co/datasets/JamshidJDMY/LLMPreSS_ClimbMix_quality) |
+| **NanoChat** | [Gaggle NanoChat IFT](https://huggingface.co/castorini/gaggle-nanochat-ift-climbmix-20261031) | ~615 million | [**~24.9 GB**](https://huggingface.co/datasets/JamshidJDMY/LLMPreSS_NanoChat_compact) | [**~44.5 GB**](https://huggingface.co/datasets/JamshidJDMY/LLMPreSS_NanoChat_quality) |
 | **Amber** | [AmberChat](https://huggingface.co/IFM/AmberChat) | ~1.21 billion | [**~48.5 GB**](https://huggingface.co/datasets/JamshidJDMY/LLMPreSS_Amber_compact) | [**~87.1 GB**](https://huggingface.co/datasets/JamshidJDMY/LLMPreSS_Amber_quality) |
 | **OLMo** | [Olmo-3-7B-Instruct](https://huggingface.co/allenai/Olmo-3-7B-Instruct) | ~6.87 billion | [**~275.0 GB**](https://huggingface.co/datasets/JamshidJDMY/LLMPreSS_OLMo_compact) | [**~494.8 GB**](https://huggingface.co/datasets/JamshidJDMY/LLMPreSS_OLMo_quality) |
 
@@ -148,8 +148,10 @@ The Amber index likewise includes both the pretraining and instruction-tuning
 data used by [AmberChat](https://huggingface.co/IFM/AmberChat). The OLMo index
 includes pretraining and instruction-tuning data for
 [Olmo-3-7B-Instruct](https://huggingface.co/allenai/Olmo-3-7B-Instruct), excluding
-DPO and RL data. For ClimbMix, we have not verified a
-released model trained on the entire indexed corpus without additional training data.
+DPO and RL data. The NanoChat index covers the documented ClimbMix training
+shards, midtraining sources, and supervised fine-tuning sources for Gaggle
+NanoChat IFT. It excludes the ClimbMix validation shard. The instruction data
+follows the published recipe, whose exact source revisions were not reported.
 
 - **📦 Compact:** Prioritizes a smaller index footprint for personal-computer use.
 - **🎯 Quality:** Uses a higher-fidelity index configuration, trading additional storage for improved retrieval quality.

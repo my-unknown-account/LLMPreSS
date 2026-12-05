@@ -8,7 +8,7 @@ def main():
     if not query:
         return
     top_k = int(input("Number of results [10]: ").strip() or "10")
-    index = SemanticIndex("ClimbMix", edition="compact", index_dir=None)
+    index = SemanticIndex("NanoChat", edition="compact", index_dir=None)
     for result in index.search(query, top_k=top_k):
         print(f"\n{result.rank}. {result.passage_id} (score={result.score:.4f})")
         print(result.text)
