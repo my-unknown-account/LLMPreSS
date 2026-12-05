@@ -148,8 +148,8 @@ used by [RedPajama-INCITE-7B-Instruct](https://huggingface.co/togethercomputer/R
 includes pretraining and instruction-tuning data for
 [Olmo-3-7B-Instruct](https://huggingface.co/allenai/Olmo-3-7B-Instruct), excluding
 DPO and RL data. The NanoChat index covers the documented ClimbMix training
-shards, midtraining sources, and supervised fine-tuning sources for Gaggle
-NanoChat IFT. It excludes the ClimbMix validation shard. The instruction data
+shards, midtraining sources, and supervised fine-tuning sources for
+[Gaggle NanoChat IFT](https://huggingface.co/castorini/gaggle-nanochat-ift-climbmix-20261031). It excludes the ClimbMix validation shard. The instruction data
 follows the published recipe, whose exact source revisions were not reported.
 
 - **📦 Compact:** Prioritizes a smaller index footprint for personal-computer use.
